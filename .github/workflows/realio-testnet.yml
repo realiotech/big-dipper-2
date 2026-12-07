@@ -71,7 +71,6 @@ jobs:
             NEXT_PUBLIC_SUBGRAPHQL_URL
             NODE_ENV
             PORT
-            PRICE_API_KEY
             PRICE_API_URL
           file: Dockerfile
           cache-from: type=gha
