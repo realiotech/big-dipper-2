@@ -1,4 +1,4 @@
-FROM node:23-alpine
+FROM node:22-alpine
 
 ARG NEXT_PUBLIC_API_URL
 ARG NEXT_PUBLIC_CHAIN_TYPE
@@ -18,7 +18,7 @@ WORKDIR /app
 
 # Installing dependencies
 COPY package*.json .npmrc ./
-RUN npm i -g npm@11.19.0
+RUN npm i -g npm@11.21.3
 RUN --mount=type=cache,target=/root/.npm npm ci
 
 # Copying source files
